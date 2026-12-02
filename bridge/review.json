@@ -1,9 +1,9 @@
 {
   "schema_version": "1.3",
-  "generated_at": "2026-12-02T12:18:04.955820+08:00",
+  "generated_at": "2026-12-02T16:19:49.229215+08:00",
   "bridge_health": {
     "status": "CURRENT",
-    "cloud_age_seconds": 19.634094,
+    "cloud_age_seconds": 185.59969,
     "job_errors": [
       {
         "job": "morning-sync",
@@ -109,6 +109,16 @@
         "status": "error",
         "details": {
           "error": "DLT official fetch failed: 567 Server Error: Unknown Status for url: https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85&provinceId=0&pageSize=100&isVerify=1&pageNo=1; provincial official fallback failed: duplicate/non-increasing draw dates"
+        }
+      },
+      {
+        "job": "delivery-readiness-dlt",
+        "status": "error",
+        "details": {
+          "target_draw_date": "2026-12-02",
+          "prediction_id": null,
+          "code": "RECOMMENDATION_MISSING",
+          "reason": "16:00推送前尚无正式冻结记录；需告警并在截止前重试，截止后禁止补预测"
         }
       }
     ]

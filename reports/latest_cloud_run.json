@@ -1,5 +1,5 @@
 {
-  "now": "2026-12-02T12:17:45.321726+08:00",
+  "now": "2026-12-02T16:16:43.629525+08:00",
   "actions": [
     {
       "job": "calendar-status",
@@ -135,21 +135,21 @@
     },
     {
       "job": "delivery-readiness-dlt",
-      "status": "pending",
+      "status": "error",
       "details": {
         "target_draw_date": "2026-12-02",
         "prediction_id": null,
-        "code": "AWAITING_FREEZE",
-        "reason": "尚未生成正式冻结记录"
+        "code": "RECOMMENDATION_MISSING",
+        "reason": "16:00推送前尚无正式冻结记录；需告警并在截止前重试，截止后禁止补预测"
       }
     }
   ],
   "trigger": {
     "event": "schedule",
-    "schedule_utc": "7,30,45 7 * * *",
-    "run_id": "46808762158",
+    "schedule_utc": "45 10 * * *",
+    "run_id": "46839729513",
     "run_attempt": "1",
-    "event_sha": "001003668ba589946039fb948a40cd8b26a3b9d4",
-    "checkout_sha": "001003668ba589946039fb948a40cd8b26a3b9d4"
+    "event_sha": "5841e8c3372a7eaafbcde617ee1b9b6f8bcbb01d",
+    "checkout_sha": "5841e8c3372a7eaafbcde617ee1b9b6f8bcbb01d"
   }
 }
