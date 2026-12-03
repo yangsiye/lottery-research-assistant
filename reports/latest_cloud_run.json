@@ -1,5 +1,5 @@
 {
-  "now": "2026-12-03T16:55:39.757301+08:00",
+  "now": "2026-12-03T20:54:38.228536+08:00",
   "actions": [
     {
       "job": "calendar-status",
@@ -117,16 +117,6 @@
       }
     },
     {
-      "job": "recommend-dlt",
-      "status": "skipped",
-      "draw_state": "NO_DRAW_TODAY",
-      "details": {
-        "status": "NO_DRAW_TODAY",
-        "scheduled_weekday": false,
-        "reason": "非该彩种常规开奖日"
-      }
-    },
-    {
       "job": "delivery-readiness-ssq",
       "status": "ok",
       "details": {
@@ -139,10 +129,10 @@
   ],
   "trigger": {
     "event": "schedule",
-    "schedule_utc": "7,30,45 7 * * *",
-    "run_id": "47070911110",
+    "schedule_utc": "45 10 * * *",
+    "run_id": "47110175682",
     "run_attempt": "1",
-    "event_sha": "a7c5f38a723b00e78cf9db3c7accc8db43425a58",
-    "checkout_sha": "a7c5f38a723b00e78cf9db3c7accc8db43425a58"
+    "event_sha": "ce2bc955ec5c67301c5693b0a8119d4234d1836b",
+    "checkout_sha": "ce2bc955ec5c67301c5693b0a8119d4234d1836b"
   }
 }
