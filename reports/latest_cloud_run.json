@@ -1,5 +1,5 @@
 {
-  "now": "2026-12-05T21:12:21.431702+08:00",
+  "now": "2026-12-05T23:53:53.115111+08:00",
   "actions": [
     {
       "job": "calendar-status",
@@ -77,15 +77,6 @@
               "decision": "pending-validation"
             },
             {
-              "name": "QJHWC/football-prediction",
-              "source_url": "https://github.com/QJHWC/football-prediction",
-              "stars": 6,
-              "updated_at": "2026-12-03T07:25:40Z",
-              "method_tags": [],
-              "hypothesis": "Lottery-related repository; requires manual/LLM method extraction",
-              "decision": "pending-validation"
-            },
-            {
               "name": "lrwei91/Lottery",
               "source_url": "https://github.com/lrwei91/Lottery",
               "stars": 3,
@@ -94,6 +85,15 @@
                 "walk_forward"
               ],
               "hypothesis": "Candidate methods: walk_forward",
+              "decision": "pending-validation"
+            },
+            {
+              "name": "QJHWC/football-prediction",
+              "source_url": "https://github.com/QJHWC/football-prediction",
+              "stars": 6,
+              "updated_at": "2026-12-03T07:25:40Z",
+              "method_tags": [],
+              "hypothesis": "Lottery-related repository; requires manual/LLM method extraction",
               "decision": "pending-validation"
             },
             {
@@ -108,8 +108,7 @@
           ]
         },
         "ssq": {
-          "synced": 500,
-          "reviews": []
+          "error": "SSQ official fetch failed: 403 Client Error: Forbidden for url: https://www.cwl.gov.cn/cwl_admin/kjxx/findDrawNotice?name=ssq&issueCount=500&pageNo=1&pageSize=100&systemType=PC; provincial official fallback failed: HTTPSConnectionPool(host='www.swlc.net.cn', port=443): Max retries exceeded with url: /lottery/ssq.html?view=previous&limit=100 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.swlc.net.cn', port=443): Read timed out. (read timeout=20)\"))"
         },
         "dlt": {
           "error": "DLT official fetch failed: 567 Server Error: Unknown Status for url: https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85&provinceId=0&pageSize=100&isVerify=1&pageNo=1; provincial official fallback failed: duplicate/non-increasing draw dates"
@@ -125,14 +124,43 @@
         "code": "RECOMMENDATION_MISSING",
         "reason": "16:00推送前尚无正式冻结记录；需告警并在截止前重试，截止后禁止补预测"
       }
+    },
+    {
+      "job": "night-review",
+      "status": "partial",
+      "details": {
+        "as_of": "2026-12-05T23:53:53.115111+08:00",
+        "calendar": {
+          "ssq": {
+            "status": "NO_DRAW_TODAY",
+            "scheduled_weekday": false,
+            "reason": "非该彩种常规开奖日"
+          },
+          "dlt": {
+            "status": "WAITING_DRAW",
+            "scheduled_weekday": true,
+            "reason": "常规开奖日，等待官方开奖结果"
+          }
+        },
+        "ssq": {
+          "draw_state": "NO_DRAW_TODAY",
+          "reviews": [],
+          "reason": "非该彩种常规开奖日"
+        },
+        "dlt": {
+          "draw_state": "BACKEND_ERROR",
+          "reviews": [],
+          "error": "DLT official fetch failed: 567 Server Error: Unknown Status for url: https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85&provinceId=0&pageSize=100&isVerify=1&pageNo=1; provincial official fallback failed: duplicate/non-increasing draw dates"
+        }
+      }
     }
   ],
   "trigger": {
     "event": "schedule",
-    "schedule_utc": "7 4,6 * * *",
-    "run_id": "47523681652",
+    "schedule_utc": "37 6 * * *",
+    "run_id": "47538796246",
     "run_attempt": "1",
-    "event_sha": "fa15533fa6a353a3d07d19aeba739db9dc079ac1",
-    "checkout_sha": "fa15533fa6a353a3d07d19aeba739db9dc079ac1"
+    "event_sha": "f4473ca0737ea4a77c2a7428bc58662e01195a4c",
+    "checkout_sha": "f4473ca0737ea4a77c2a7428bc58662e01195a4c"
   }
 }
