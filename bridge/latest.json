@@ -1,225 +1,23 @@
 {
   "schema_version": "1.3",
-  "generated_at": "2026-12-08T23:24:42.698643+08:00",
+  "generated_at": "2026-12-09T02:59:03.238940+08:00",
   "bridge_health": {
     "status": "CURRENT",
-    "cloud_age_seconds": 23.480438,
-    "job_errors": [
-      {
-        "job": "morning-sync",
-        "status": "partial",
-        "details": {
-          "research": {
-            "github_candidates": [
-              {
-                "name": "bbsx123321/lottery-predictions",
-                "source_url": "https://github.com/bbsx123321/lottery-predictions",
-                "stars": 0,
-                "updated_at": "2026-11-03T00:39:49Z",
-                "method_tags": [],
-                "hypothesis": "Lottery-related repository; requires manual/LLM method extraction",
-                "decision": "pending-validation"
-              },
-              {
-                "name": "zhhyowner-arch/AI-Powered-Lottery-Prediction",
-                "source_url": "https://github.com/zhhyowner-arch/AI-Powered-Lottery-Prediction",
-                "stars": 4,
-                "updated_at": "2026-10-27T12:46:15Z",
-                "method_tags": [],
-                "hypothesis": "Lottery-related repository; requires manual/LLM method extraction",
-                "decision": "pending-validation"
-              },
-              {
-                "name": "Andyt2666/ssq-prediction-ai",
-                "source_url": "https://github.com/Andyt2666/ssq-prediction-ai",
-                "stars": 0,
-                "updated_at": "2026-10-16T10:17:14Z",
-                "method_tags": [
-                  "markov",
-                  "monte_carlo",
-                  "walk_forward"
-                ],
-                "hypothesis": "Candidate methods: markov, monte_carlo, walk_forward",
-                "decision": "pending-validation"
-              },
-              {
-                "name": "hansonDing/shuangseqiu-prediction",
-                "source_url": "https://github.com/hansonDing/shuangseqiu-prediction",
-                "stars": 0,
-                "updated_at": "2026-10-10T02:19:17Z",
-                "method_tags": [],
-                "hypothesis": "Lottery-related repository; requires manual/LLM method extraction",
-                "decision": "pending-validation"
-              },
-              {
-                "name": "longgeyyds/ssq-fusion",
-                "source_url": "https://github.com/longgeyyds/ssq-fusion",
-                "stars": 2,
-                "updated_at": "2026-11-09T09:33:13Z",
-                "method_tags": [
-                  "bayesian",
-                  "lstm_gru",
-                  "reinforcement_learning"
-                ],
-                "hypothesis": "Candidate methods: bayesian, lstm_gru, reinforcement_learning",
-                "decision": "pending-validation"
-              },
-              {
-                "name": "lrwei91/Lottery",
-                "source_url": "https://github.com/lrwei91/Lottery",
-                "stars": 3,
-                "updated_at": "2026-11-12T14:40:56Z",
-                "method_tags": [
-                  "walk_forward"
-                ],
-                "hypothesis": "Candidate methods: walk_forward",
-                "decision": "pending-validation"
-              },
-              {
-                "name": "QJHWC/football-prediction",
-                "source_url": "https://github.com/QJHWC/football-prediction",
-                "stars": 7,
-                "updated_at": "2026-12-07T09:25:05Z",
-                "method_tags": [],
-                "hypothesis": "Lottery-related repository; requires manual/LLM method extraction",
-                "decision": "pending-validation"
-              },
-              {
-                "name": "veriyoung/super-lotto-tool",
-                "source_url": "https://github.com/veriyoung/super-lotto-tool",
-                "stars": 0,
-                "updated_at": "2026-11-11T01:48:46Z",
-                "method_tags": [],
-                "hypothesis": "Lottery-related repository; requires manual/LLM method extraction",
-                "decision": "pending-validation"
-              }
-            ]
-          },
-          "ssq": {
-            "synced": 500,
-            "reviews": [
-              {
-                "prediction_id": 32,
-                "lottery": "ssq",
-                "basis_issue": "2026140",
-                "target_draw_date": "2026-12-08",
-                "actual_issue": "2026141",
-                "predicted_main": [
-                  14,
-                  18,
-                  22,
-                  30,
-                  31,
-                  33
-                ],
-                "predicted_bonus": [
-                  10
-                ],
-                "actual_main": [
-                  10,
-                  15,
-                  20,
-                  28,
-                  32,
-                  33
-                ],
-                "actual_bonus": [
-                  1
-                ],
-                "model_version": "unified-v1.5-frozen-oos-holdout",
-                "freeze_sha256": "e2e5690e6e8790c29f20a3fe2a49bbf0f4c7095a32bc9ac07585bbf701bea369",
-                "main_hits": 1,
-                "bonus_hits": 0,
-                "tier": null,
-                "prize_amount": 0,
-                "prize_status": "VERIFIED",
-                "cost": 2,
-                "net_return": -2,
-                "model_attribution": {
-                  "main": {
-                    "bayes": {
-                      "brier": 0.15247401718265755,
-                      "logloss": 0.48676761271490654,
-                      "topk_recall": 0.16666666666666666,
-                      "mean_hits": 1.0,
-                      "calibration_gap": 0.0
-                    },
-                    "hist_gb": {
-                      "brier": 0.14708440419275218,
-                      "logloss": 0.46858792218006456,
-                      "topk_recall": 0.5,
-                      "mean_hits": 3.0,
-                      "calibration_gap": 0.0013053529241811301
-                    },
-                    "logistic": {
-                      "brier": 0.14848791115461363,
-                      "logloss": 0.47332491807283716,
-                      "topk_recall": 0.3333333333333333,
-                      "mean_hits": 2.0,
-                      "calibration_gap": 0.0004992455250114325
-                    },
-                    "uniform": {
-                      "brier": 0.1487603305785124,
-                      "logloss": 0.4741393130578374,
-                      "topk_recall": 0.5,
-                      "mean_hits": 3.0,
-                      "calibration_gap": 0.0
-                    }
-                  },
-                  "bonus": {
-                    "bayes": {
-                      "brier": 0.05928683280944824,
-                      "logloss": 0.23872246581057036,
-                      "topk_recall": 0.0,
-                      "mean_hits": 0.0,
-                      "calibration_gap": 0.0
-                    },
-                    "hist_gb": {
-                      "brier": 0.056756026795349565,
-                      "logloss": 0.21689886266237587,
-                      "topk_recall": 0.0,
-                      "mean_hits": 0.0,
-                      "calibration_gap": 0.0019802579820214217
-                    },
-                    "logistic": {
-                      "brier": 0.060352927199048424,
-                      "logloss": 0.25024260774021156,
-                      "topk_recall": 0.0,
-                      "mean_hits": 0.0,
-                      "calibration_gap": 0.0004170115610350744
-                    },
-                    "uniform": {
-                      "brier": 0.05859375,
-                      "logloss": 0.2337916587064593,
-                      "topk_recall": 0.0,
-                      "mean_hits": 0.0,
-                      "calibration_gap": 0.0
-                    }
-                  }
-                },
-                "governance_action": "保持；单期结果仅增加前向样本，不触发模型晋级。下次训练更新滚动验证和留出门槛。"
-              }
-            ]
-          },
-          "dlt": {
-            "error": "DLT official fetch failed: 567 Server Error: Unknown Status for url: https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85&provinceId=0&pageSize=100&isVerify=1&pageNo=1; provincial official fallback failed: duplicate/non-increasing draw dates"
-          }
-        }
-      }
-    ]
+    "cloud_age_seconds": 0.218093,
+    "job_errors": []
   },
   "draw_states": {
     "ssq": {
-      "status": "DRAW_COMPLETED",
-      "scheduled_weekday": true,
-      "reason": "官方开奖结果已入库",
-      "as_of_date": "2026-12-08"
-    },
-    "dlt": {
       "status": "NO_DRAW_TODAY",
       "scheduled_weekday": false,
       "reason": "非该彩种常规开奖日",
-      "as_of_date": "2026-12-08"
+      "as_of_date": "2026-12-09"
+    },
+    "dlt": {
+      "status": "WAITING_DRAW",
+      "scheduled_weekday": true,
+      "reason": "常规开奖日，等待官方开奖结果",
+      "as_of_date": "2026-12-09"
     }
   },
   "data_health": {
@@ -249,327 +47,70 @@
   "publications": {
     "ssq": {
       "status": "WITHHELD",
-      "reason": "PUBLICATION_CLOSED",
-      "lottery": "ssq",
-      "evaluated_at": "2026-12-08T23:24:42.698643+08:00",
-      "target_draw_date": "2026-12-08",
-      "valid_until": "2026-12-08T20:00:00+08:00",
-      "checks": {},
-      "warnings": [],
-      "dedupe_status": "REQUIRES_DELIVERY_HISTORY",
-      "delivered": false,
-      "frozen_record_present": true,
-      "prediction_id": 32
-    },
-    "dlt": {
-      "status": "WITHHELD",
       "reason": "NO_DRAW_TODAY",
-      "lottery": "dlt",
-      "evaluated_at": "2026-12-08T23:24:42.698643+08:00",
-      "target_draw_date": "2026-12-08",
-      "valid_until": "2026-12-08T20:00:00+08:00",
+      "lottery": "ssq",
+      "evaluated_at": "2026-12-09T02:59:03.238940+08:00",
+      "target_draw_date": "2026-12-09",
+      "valid_until": "2026-12-09T20:00:00+08:00",
       "checks": {},
       "warnings": [],
       "dedupe_status": "REQUIRES_DELIVERY_HISTORY",
       "delivered": false
+    },
+    "dlt": {
+      "status": "WITHHELD",
+      "reason": "RECOMMENDATION_MISSING",
+      "lottery": "dlt",
+      "evaluated_at": "2026-12-09T02:59:03.238940+08:00",
+      "target_draw_date": "2026-12-09",
+      "valid_until": "2026-12-09T20:00:00+08:00",
+      "checks": {},
+      "warnings": [],
+      "dedupe_status": "REQUIRES_DELIVERY_HISTORY",
+      "delivered": false,
+      "frozen_record_present": false
     }
   },
   "ssq": null,
   "dlt": null,
-  "latest_review": {
-    "as_of": "2026-12-08T23:24:19.218205+08:00",
-    "calendar": {
-      "ssq": {
-        "status": "WAITING_DRAW",
-        "scheduled_weekday": true,
-        "reason": "常规开奖日，等待官方开奖结果"
-      },
-      "dlt": {
-        "status": "NO_DRAW_TODAY",
-        "scheduled_weekday": false,
-        "reason": "非该彩种常规开奖日"
-      }
-    },
-    "ssq": {
-      "draw_state": "DRAW_COMPLETED",
-      "reviews": [],
-      "reason": "官方开奖结果已入库",
-      "prediction_available": true
-    },
-    "dlt": {
-      "draw_state": "NO_DRAW_TODAY",
-      "reviews": [],
-      "reason": "非该彩种常规开奖日"
-    }
-  },
+  "latest_review": null,
   "latest_cloud_run": {
-    "now": "2026-12-08T23:24:19.218205+08:00",
+    "now": "2026-12-09T02:59:03.020847+08:00",
     "actions": [
       {
         "job": "calendar-status",
         "status": "ok",
         "details": {
           "ssq": {
-            "status": "WAITING_DRAW",
-            "scheduled_weekday": true,
-            "reason": "常规开奖日，等待官方开奖结果"
-          },
-          "dlt": {
             "status": "NO_DRAW_TODAY",
             "scheduled_weekday": false,
             "reason": "非该彩种常规开奖日"
-          }
-        }
-      },
-      {
-        "job": "morning-sync",
-        "status": "partial",
-        "details": {
-          "research": {
-            "github_candidates": [
-              {
-                "name": "bbsx123321/lottery-predictions",
-                "source_url": "https://github.com/bbsx123321/lottery-predictions",
-                "stars": 0,
-                "updated_at": "2026-11-03T00:39:49Z",
-                "method_tags": [],
-                "hypothesis": "Lottery-related repository; requires manual/LLM method extraction",
-                "decision": "pending-validation"
-              },
-              {
-                "name": "zhhyowner-arch/AI-Powered-Lottery-Prediction",
-                "source_url": "https://github.com/zhhyowner-arch/AI-Powered-Lottery-Prediction",
-                "stars": 4,
-                "updated_at": "2026-10-27T12:46:15Z",
-                "method_tags": [],
-                "hypothesis": "Lottery-related repository; requires manual/LLM method extraction",
-                "decision": "pending-validation"
-              },
-              {
-                "name": "Andyt2666/ssq-prediction-ai",
-                "source_url": "https://github.com/Andyt2666/ssq-prediction-ai",
-                "stars": 0,
-                "updated_at": "2026-10-16T10:17:14Z",
-                "method_tags": [
-                  "markov",
-                  "monte_carlo",
-                  "walk_forward"
-                ],
-                "hypothesis": "Candidate methods: markov, monte_carlo, walk_forward",
-                "decision": "pending-validation"
-              },
-              {
-                "name": "hansonDing/shuangseqiu-prediction",
-                "source_url": "https://github.com/hansonDing/shuangseqiu-prediction",
-                "stars": 0,
-                "updated_at": "2026-10-10T02:19:17Z",
-                "method_tags": [],
-                "hypothesis": "Lottery-related repository; requires manual/LLM method extraction",
-                "decision": "pending-validation"
-              },
-              {
-                "name": "longgeyyds/ssq-fusion",
-                "source_url": "https://github.com/longgeyyds/ssq-fusion",
-                "stars": 2,
-                "updated_at": "2026-11-09T09:33:13Z",
-                "method_tags": [
-                  "bayesian",
-                  "lstm_gru",
-                  "reinforcement_learning"
-                ],
-                "hypothesis": "Candidate methods: bayesian, lstm_gru, reinforcement_learning",
-                "decision": "pending-validation"
-              },
-              {
-                "name": "lrwei91/Lottery",
-                "source_url": "https://github.com/lrwei91/Lottery",
-                "stars": 3,
-                "updated_at": "2026-11-12T14:40:56Z",
-                "method_tags": [
-                  "walk_forward"
-                ],
-                "hypothesis": "Candidate methods: walk_forward",
-                "decision": "pending-validation"
-              },
-              {
-                "name": "QJHWC/football-prediction",
-                "source_url": "https://github.com/QJHWC/football-prediction",
-                "stars": 7,
-                "updated_at": "2026-12-07T09:25:05Z",
-                "method_tags": [],
-                "hypothesis": "Lottery-related repository; requires manual/LLM method extraction",
-                "decision": "pending-validation"
-              },
-              {
-                "name": "veriyoung/super-lotto-tool",
-                "source_url": "https://github.com/veriyoung/super-lotto-tool",
-                "stars": 0,
-                "updated_at": "2026-11-11T01:48:46Z",
-                "method_tags": [],
-                "hypothesis": "Lottery-related repository; requires manual/LLM method extraction",
-                "decision": "pending-validation"
-              }
-            ]
-          },
-          "ssq": {
-            "synced": 500,
-            "reviews": [
-              {
-                "prediction_id": 32,
-                "lottery": "ssq",
-                "basis_issue": "2026140",
-                "target_draw_date": "2026-12-08",
-                "actual_issue": "2026141",
-                "predicted_main": [
-                  14,
-                  18,
-                  22,
-                  30,
-                  31,
-                  33
-                ],
-                "predicted_bonus": [
-                  10
-                ],
-                "actual_main": [
-                  10,
-                  15,
-                  20,
-                  28,
-                  32,
-                  33
-                ],
-                "actual_bonus": [
-                  1
-                ],
-                "model_version": "unified-v1.5-frozen-oos-holdout",
-                "freeze_sha256": "e2e5690e6e8790c29f20a3fe2a49bbf0f4c7095a32bc9ac07585bbf701bea369",
-                "main_hits": 1,
-                "bonus_hits": 0,
-                "tier": null,
-                "prize_amount": 0,
-                "prize_status": "VERIFIED",
-                "cost": 2,
-                "net_return": -2,
-                "model_attribution": {
-                  "main": {
-                    "bayes": {
-                      "brier": 0.15247401718265755,
-                      "logloss": 0.48676761271490654,
-                      "topk_recall": 0.16666666666666666,
-                      "mean_hits": 1.0,
-                      "calibration_gap": 0.0
-                    },
-                    "hist_gb": {
-                      "brier": 0.14708440419275218,
-                      "logloss": 0.46858792218006456,
-                      "topk_recall": 0.5,
-                      "mean_hits": 3.0,
-                      "calibration_gap": 0.0013053529241811301
-                    },
-                    "logistic": {
-                      "brier": 0.14848791115461363,
-                      "logloss": 0.47332491807283716,
-                      "topk_recall": 0.3333333333333333,
-                      "mean_hits": 2.0,
-                      "calibration_gap": 0.0004992455250114325
-                    },
-                    "uniform": {
-                      "brier": 0.1487603305785124,
-                      "logloss": 0.4741393130578374,
-                      "topk_recall": 0.5,
-                      "mean_hits": 3.0,
-                      "calibration_gap": 0.0
-                    }
-                  },
-                  "bonus": {
-                    "bayes": {
-                      "brier": 0.05928683280944824,
-                      "logloss": 0.23872246581057036,
-                      "topk_recall": 0.0,
-                      "mean_hits": 0.0,
-                      "calibration_gap": 0.0
-                    },
-                    "hist_gb": {
-                      "brier": 0.056756026795349565,
-                      "logloss": 0.21689886266237587,
-                      "topk_recall": 0.0,
-                      "mean_hits": 0.0,
-                      "calibration_gap": 0.0019802579820214217
-                    },
-                    "logistic": {
-                      "brier": 0.060352927199048424,
-                      "logloss": 0.25024260774021156,
-                      "topk_recall": 0.0,
-                      "mean_hits": 0.0,
-                      "calibration_gap": 0.0004170115610350744
-                    },
-                    "uniform": {
-                      "brier": 0.05859375,
-                      "logloss": 0.2337916587064593,
-                      "topk_recall": 0.0,
-                      "mean_hits": 0.0,
-                      "calibration_gap": 0.0
-                    }
-                  }
-                },
-                "governance_action": "保持；单期结果仅增加前向样本，不触发模型晋级。下次训练更新滚动验证和留出门槛。"
-              }
-            ]
           },
           "dlt": {
-            "error": "DLT official fetch failed: 567 Server Error: Unknown Status for url: https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85&provinceId=0&pageSize=100&isVerify=1&pageNo=1; provincial official fallback failed: duplicate/non-increasing draw dates"
+            "status": "WAITING_DRAW",
+            "scheduled_weekday": true,
+            "reason": "常规开奖日，等待官方开奖结果"
           }
         }
       },
       {
-        "job": "delivery-readiness-ssq",
-        "status": "ok",
+        "job": "delivery-readiness-dlt",
+        "status": "pending",
         "details": {
-          "target_draw_date": "2026-12-08",
-          "prediction_id": 32,
-          "code": "FROZEN_AVAILABLE",
-          "reason": "正式冻结记录已存在；后续运行复用，不重新选号"
-        }
-      },
-      {
-        "job": "night-review",
-        "status": "ok",
-        "details": {
-          "as_of": "2026-12-08T23:24:19.218205+08:00",
-          "calendar": {
-            "ssq": {
-              "status": "WAITING_DRAW",
-              "scheduled_weekday": true,
-              "reason": "常规开奖日，等待官方开奖结果"
-            },
-            "dlt": {
-              "status": "NO_DRAW_TODAY",
-              "scheduled_weekday": false,
-              "reason": "非该彩种常规开奖日"
-            }
-          },
-          "ssq": {
-            "draw_state": "DRAW_COMPLETED",
-            "reviews": [],
-            "reason": "官方开奖结果已入库",
-            "prediction_available": true
-          },
-          "dlt": {
-            "draw_state": "NO_DRAW_TODAY",
-            "reviews": [],
-            "reason": "非该彩种常规开奖日"
-          }
+          "target_draw_date": "2026-12-09",
+          "prediction_id": null,
+          "code": "AWAITING_FREEZE",
+          "reason": "尚未生成正式冻结记录"
         }
       }
     ],
     "trigger": {
       "event": "schedule",
-      "schedule_utc": "7 4,6 * * *",
-      "run_id": "48093015431",
+      "schedule_utc": "37 6 * * *",
+      "run_id": "48136532452",
       "run_attempt": "1",
-      "event_sha": "7d8bf2948fdec2b23b813397d209ebb593229a4a",
-      "checkout_sha": "7d8bf2948fdec2b23b813397d209ebb593229a4a"
+      "event_sha": "b296ab64d2dbd5d99ea6997b3ac0c9cb93039bd6",
+      "checkout_sha": "b296ab64d2dbd5d99ea6997b3ac0c9cb93039bd6"
     }
   },
   "recent_reviews": [
