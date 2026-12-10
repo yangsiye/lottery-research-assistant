@@ -1,5 +1,5 @@
 {
-  "now": "2026-12-10T13:37:07.347174+08:00",
+  "now": "2026-12-10T22:49:05.574393+08:00",
   "actions": [
     {
       "job": "calendar-status",
@@ -109,21 +109,113 @@
         },
         "ssq": {
           "synced": 500,
-          "reviews": []
+          "reviews": [
+            {
+              "prediction_id": 33,
+              "lottery": "ssq",
+              "basis_issue": "2026141",
+              "target_draw_date": "2026-12-10",
+              "actual_issue": "2026142",
+              "predicted_main": [
+                7,
+                12,
+                18,
+                26,
+                30,
+                32
+              ],
+              "predicted_bonus": [
+                8
+              ],
+              "actual_main": [
+                1,
+                3,
+                5,
+                15,
+                21,
+                22
+              ],
+              "actual_bonus": [
+                8
+              ],
+              "model_version": "unified-v1.5-frozen-oos-holdout",
+              "freeze_sha256": "67c392ed6687e417d749ecc0a18fbcd9639c717acf291c11b0b28c8ed36cdeca",
+              "main_hits": 0,
+              "bonus_hits": 1,
+              "tier": "六等奖",
+              "prize_amount": 5,
+              "prize_status": "VERIFIED",
+              "cost": 2,
+              "net_return": 3,
+              "model_attribution": {
+                "main": {
+                  "bayes": {
+                    "brier": 0.14938942985429582,
+                    "logloss": 0.4762468779129819,
+                    "topk_recall": 0.16666666666666666,
+                    "mean_hits": 1.0,
+                    "calibration_gap": 0.0
+                  },
+                  "hist_gb": {
+                    "brier": 0.14903840020056308,
+                    "logloss": 0.47476403207164375,
+                    "topk_recall": 0.16666666666666666,
+                    "mean_hits": 1.0,
+                    "calibration_gap": 0.0028455135882187177
+                  },
+                  "logistic": {
+                    "brier": 0.14858848732958296,
+                    "logloss": 0.4734524522918151,
+                    "topk_recall": 0.16666666666666666,
+                    "mean_hits": 1.0,
+                    "calibration_gap": 0.0002299507457699801
+                  },
+                  "uniform": {
+                    "brier": 0.14876033057851237,
+                    "logloss": 0.4741393130578374,
+                    "topk_recall": 0.0,
+                    "mean_hits": 0.0,
+                    "calibration_gap": 0.0
+                  }
+                },
+                "bonus": {
+                  "bayes": {
+                    "brier": 0.05928683280944824,
+                    "logloss": 0.23872246581057033,
+                    "topk_recall": 0.0,
+                    "mean_hits": 0.0,
+                    "calibration_gap": 0.0
+                  },
+                  "hist_gb": {
+                    "brier": 0.06047809217867233,
+                    "logloss": 0.2500930077192402,
+                    "topk_recall": 0.0,
+                    "mean_hits": 0.0,
+                    "calibration_gap": 0.0017884334625033471
+                  },
+                  "logistic": {
+                    "brier": 0.0585780737400663,
+                    "logloss": 0.2333109591819294,
+                    "topk_recall": 0.0,
+                    "mean_hits": 0.0,
+                    "calibration_gap": 0.0005169234363707961
+                  },
+                  "uniform": {
+                    "brier": 0.05859375,
+                    "logloss": 0.2337916587064593,
+                    "topk_recall": 0.0,
+                    "mean_hits": 0.0,
+                    "calibration_gap": 0.0
+                  }
+                }
+              },
+              "governance_action": "保持；单期结果仅增加前向样本，不触发模型晋级。下次训练更新滚动验证和留出门槛。"
+            }
+          ]
         },
         "dlt": {
           "error": "DLT official fetch failed: 567 Server Error: Unknown Status for url: https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85&provinceId=0&pageSize=100&isVerify=1&pageNo=1; provincial official fallback failed: duplicate/non-increasing draw dates"
         }
-      }
-    },
-    {
-      "job": "recommend-dlt",
-      "status": "skipped",
-      "draw_state": "NO_DRAW_TODAY",
-      "details": {
-        "status": "NO_DRAW_TODAY",
-        "scheduled_weekday": false,
-        "reason": "非该彩种常规开奖日"
       }
     },
     {
@@ -139,10 +231,10 @@
   ],
   "trigger": {
     "event": "schedule",
-    "schedule_utc": "7,37 15 * * *",
-    "run_id": "48480844256",
+    "schedule_utc": "37 0 * * *",
+    "run_id": "48572306270",
     "run_attempt": "1",
-    "event_sha": "29ba7952a5895ff8d2b34610270cfdfd645d2edb",
-    "checkout_sha": "29ba7952a5895ff8d2b34610270cfdfd645d2edb"
+    "event_sha": "c41e702368b29fa3f6b5fa8e572e0f9e8b3e2893",
+    "checkout_sha": "c41e702368b29fa3f6b5fa8e572e0f9e8b3e2893"
   }
 }
