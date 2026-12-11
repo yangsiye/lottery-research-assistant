@@ -1,5 +1,5 @@
 {
-  "now": "2026-12-11T15:33:04.272089+08:00",
+  "now": "2026-12-11T23:41:01.390319+08:00",
   "actions": [
     {
       "job": "calendar-status",
@@ -117,32 +117,41 @@
       }
     },
     {
-      "job": "recommend-ssq",
-      "status": "skipped",
-      "draw_state": "NO_DRAW_TODAY",
+      "job": "night-review",
+      "status": "ok",
       "details": {
-        "status": "NO_DRAW_TODAY",
-        "scheduled_weekday": false,
-        "reason": "非该彩种常规开奖日"
-      }
-    },
-    {
-      "job": "recommend-dlt",
-      "status": "skipped",
-      "draw_state": "NO_DRAW_TODAY",
-      "details": {
-        "status": "NO_DRAW_TODAY",
-        "scheduled_weekday": false,
-        "reason": "非该彩种常规开奖日"
+        "as_of": "2026-12-11T23:41:01.390319+08:00",
+        "calendar": {
+          "ssq": {
+            "status": "NO_DRAW_TODAY",
+            "scheduled_weekday": false,
+            "reason": "非该彩种常规开奖日"
+          },
+          "dlt": {
+            "status": "NO_DRAW_TODAY",
+            "scheduled_weekday": false,
+            "reason": "非该彩种常规开奖日"
+          }
+        },
+        "ssq": {
+          "draw_state": "NO_DRAW_TODAY",
+          "reviews": [],
+          "reason": "非该彩种常规开奖日"
+        },
+        "dlt": {
+          "draw_state": "NO_DRAW_TODAY",
+          "reviews": [],
+          "reason": "非该彩种常规开奖日"
+        }
       }
     }
   ],
   "trigger": {
     "event": "schedule",
-    "schedule_utc": "7,37 15 * * *",
-    "run_id": "48737159506",
+    "schedule_utc": "37 0 * * *",
+    "run_id": "48816205550",
     "run_attempt": "1",
-    "event_sha": "10ed60643b341f71ab3449b9fc0f97980dfb824b",
-    "checkout_sha": "10ed60643b341f71ab3449b9fc0f97980dfb824b"
+    "event_sha": "ab45c7083ceff6266ebe90a774dc098789c1f83a",
+    "checkout_sha": "ab45c7083ceff6266ebe90a774dc098789c1f83a"
   }
 }
