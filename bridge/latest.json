@@ -1,9 +1,9 @@
 {
   "schema_version": "1.3",
-  "generated_at": "2026-12-13T06:40:08.632242+08:00",
+  "generated_at": "2026-12-13T07:01:57.610387+08:00",
   "bridge_health": {
     "status": "CURRENT",
-    "cloud_age_seconds": 0.162421,
+    "cloud_age_seconds": 0.184827,
     "job_errors": []
   },
   "draw_states": {
@@ -49,7 +49,7 @@
       "status": "WITHHELD",
       "reason": "RECOMMENDATION_MISSING",
       "lottery": "ssq",
-      "evaluated_at": "2026-12-13T06:40:08.632242+08:00",
+      "evaluated_at": "2026-12-13T07:01:57.610387+08:00",
       "target_draw_date": "2026-12-13",
       "valid_until": "2026-12-13T20:00:00+08:00",
       "checks": {},
@@ -62,7 +62,7 @@
       "status": "WITHHELD",
       "reason": "NO_DRAW_TODAY",
       "lottery": "dlt",
-      "evaluated_at": "2026-12-13T06:40:08.632242+08:00",
+      "evaluated_at": "2026-12-13T07:01:57.610387+08:00",
       "target_draw_date": "2026-12-13",
       "valid_until": "2026-12-13T20:00:00+08:00",
       "checks": {},
@@ -75,7 +75,7 @@
   "dlt": null,
   "latest_review": null,
   "latest_cloud_run": {
-    "now": "2026-12-13T06:40:08.469821+08:00",
+    "now": "2026-12-13T07:01:57.425560+08:00",
     "actions": [
       {
         "job": "calendar-status",
@@ -106,11 +106,11 @@
     ],
     "trigger": {
       "event": "schedule",
-      "schedule_utc": "37 6 * * *",
-      "run_id": "49035569528",
+      "schedule_utc": "7,30,45 7 * * *",
+      "run_id": "49037674480",
       "run_attempt": "1",
-      "event_sha": "6fec2d0c15a533b71978ea2e9cf2a3f83e94e09f",
-      "checkout_sha": "6fec2d0c15a533b71978ea2e9cf2a3f83e94e09f"
+      "event_sha": "d265c85d4b7db3fe9ab2d24421fe1eeec2785cd8",
+      "checkout_sha": "d265c85d4b7db3fe9ab2d24421fe1eeec2785cd8"
     }
   },
   "recent_reviews": [
