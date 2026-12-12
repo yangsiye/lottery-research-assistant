@@ -1,5 +1,5 @@
 {
-  "now": "2026-12-12T15:34:28.503988+08:00",
+  "now": "2026-12-12T23:02:21.477482+08:00",
   "actions": [
     {
       "job": "calendar-status",
@@ -117,39 +117,51 @@
       }
     },
     {
-      "job": "recommend-ssq",
-      "status": "skipped",
-      "draw_state": "NO_DRAW_TODAY",
-      "details": {
-        "status": "NO_DRAW_TODAY",
-        "scheduled_weekday": false,
-        "reason": "非该彩种常规开奖日"
-      }
-    },
-    {
-      "job": "recommend-dlt",
-      "status": "error",
-      "details": {
-        "error": "DLT official fetch failed: 567 Server Error: Unknown Status for url: https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85&provinceId=0&pageSize=100&isVerify=1&pageNo=1; provincial official fallback failed: duplicate/non-increasing draw dates"
-      }
-    },
-    {
       "job": "delivery-readiness-dlt",
-      "status": "pending",
+      "status": "error",
       "details": {
         "target_draw_date": "2026-12-12",
         "prediction_id": null,
-        "code": "AWAITING_FREEZE",
-        "reason": "尚未生成正式冻结记录"
+        "code": "RECOMMENDATION_MISSING",
+        "reason": "16:00推送前尚无正式冻结记录；需告警并在截止前重试，截止后禁止补预测"
+      }
+    },
+    {
+      "job": "night-review",
+      "status": "partial",
+      "details": {
+        "as_of": "2026-12-12T23:02:21.477482+08:00",
+        "calendar": {
+          "ssq": {
+            "status": "NO_DRAW_TODAY",
+            "scheduled_weekday": false,
+            "reason": "非该彩种常规开奖日"
+          },
+          "dlt": {
+            "status": "WAITING_DRAW",
+            "scheduled_weekday": true,
+            "reason": "常规开奖日，等待官方开奖结果"
+          }
+        },
+        "ssq": {
+          "draw_state": "NO_DRAW_TODAY",
+          "reviews": [],
+          "reason": "非该彩种常规开奖日"
+        },
+        "dlt": {
+          "draw_state": "BACKEND_ERROR",
+          "reviews": [],
+          "error": "DLT official fetch failed: 567 Server Error: Unknown Status for url: https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85&provinceId=0&pageSize=100&isVerify=1&pageNo=1; provincial official fallback failed: duplicate/non-increasing draw dates"
+        }
       }
     }
   ],
   "trigger": {
     "event": "schedule",
-    "schedule_utc": "7,37 15 * * *",
-    "run_id": "48947597560",
+    "schedule_utc": "37 0 * * *",
+    "run_id": "48988896777",
     "run_attempt": "1",
-    "event_sha": "fb6c5dac3e33282fc78227b259676e90e967c9f5",
-    "checkout_sha": "fb6c5dac3e33282fc78227b259676e90e967c9f5"
+    "event_sha": "779d127d414307a1d593a5b7932ef27ec2d81699",
+    "checkout_sha": "779d127d414307a1d593a5b7932ef27ec2d81699"
   }
 }
