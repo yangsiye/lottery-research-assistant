@@ -1,9 +1,9 @@
 {
   "schema_version": "1.3",
-  "generated_at": "2026-12-13T13:54:51.449187+08:00",
+  "generated_at": "2026-12-13T21:48:12.270891+08:00",
   "bridge_health": {
     "status": "CURRENT",
-    "cloud_age_seconds": 11.890912,
+    "cloud_age_seconds": 12.927729,
     "job_errors": [
       {
         "job": "morning-sync",
@@ -78,8 +78,8 @@
               {
                 "name": "QJHWC/football-prediction",
                 "source_url": "https://github.com/QJHWC/football-prediction",
-                "stars": 7,
-                "updated_at": "2026-12-07T09:25:05Z",
+                "stars": 8,
+                "updated_at": "2026-12-13T11:23:35Z",
                 "method_tags": [],
                 "hypothesis": "Lottery-related repository; requires manual/LLM method extraction",
                 "decision": "pending-validation"
@@ -110,7 +110,7 @@
     "ssq": {
       "status": "WAITING_DRAW",
       "scheduled_weekday": true,
-      "reason": "当日正式冻结记录已核验；桥接运行健康单独报告",
+      "reason": "常规开奖日，等待官方开奖结果",
       "as_of_date": "2026-12-13"
     },
     "dlt": {

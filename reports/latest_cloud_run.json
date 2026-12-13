@@ -1,5 +1,5 @@
 {
-  "now": "2026-12-13T13:54:39.558275+08:00",
+  "now": "2026-12-13T21:47:59.343162+08:00",
   "actions": [
     {
       "job": "calendar-status",
@@ -90,8 +90,8 @@
             {
               "name": "QJHWC/football-prediction",
               "source_url": "https://github.com/QJHWC/football-prediction",
-              "stars": 7,
-              "updated_at": "2026-12-07T09:25:05Z",
+              "stars": 8,
+              "updated_at": "2026-12-13T11:23:35Z",
               "method_tags": [],
               "hypothesis": "Lottery-related repository; requires manual/LLM method extraction",
               "decision": "pending-validation"
@@ -117,16 +117,6 @@
       }
     },
     {
-      "job": "recommend-dlt",
-      "status": "skipped",
-      "draw_state": "NO_DRAW_TODAY",
-      "details": {
-        "status": "NO_DRAW_TODAY",
-        "scheduled_weekday": false,
-        "reason": "非该彩种常规开奖日"
-      }
-    },
-    {
       "job": "delivery-readiness-ssq",
       "status": "ok",
       "details": {
@@ -139,10 +129,10 @@
   ],
   "trigger": {
     "event": "schedule",
-    "schedule_utc": "7,37 15 * * *",
-    "run_id": "49073906225",
+    "schedule_utc": "37 0 * * *",
+    "run_id": "49117388787",
     "run_attempt": "1",
-    "event_sha": "0e162bdce763af076c20976d0dcbd9643523a3a9",
-    "checkout_sha": "0e162bdce763af076c20976d0dcbd9643523a3a9"
+    "event_sha": "72dccc0cd4f9cedd983a36b197c0713517593813",
+    "checkout_sha": "72dccc0cd4f9cedd983a36b197c0713517593813"
   }
 }
