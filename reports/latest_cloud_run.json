@@ -1,5 +1,5 @@
 {
-  "now": "2026-12-17T21:41:42.881407+08:00",
+  "now": "2026-12-17T22:11:56.963444+08:00",
   "actions": [
     {
       "job": "calendar-status",
@@ -129,10 +129,10 @@
   ],
   "trigger": {
     "event": "schedule",
-    "schedule_utc": "37 6 * * *",
-    "run_id": "50066423873",
+    "schedule_utc": "7,30,45 7 * * *",
+    "run_id": "50072443624",
     "run_attempt": "1",
-    "event_sha": "b811a4f001935a54f324a4066917d606785bbeda",
-    "checkout_sha": "b811a4f001935a54f324a4066917d606785bbeda"
+    "event_sha": "157f35a2099693da046ddd6377d2eb32e05bf155",
+    "checkout_sha": "157f35a2099693da046ddd6377d2eb32e05bf155"
   }
 }
