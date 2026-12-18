@@ -1,9 +1,9 @@
 {
   "schema_version": "1.3",
-  "generated_at": "2026-12-18T13:53:06.702196+08:00",
+  "generated_at": "2026-12-18T18:29:26.618216+08:00",
   "bridge_health": {
     "status": "CURRENT",
-    "cloud_age_seconds": 176.141022,
+    "cloud_age_seconds": 73.478194,
     "job_errors": [
       {
         "job": "morning-sync",
@@ -97,109 +97,7 @@
           },
           "ssq": {
             "synced": 500,
-            "reviews": [
-              {
-                "prediction_id": 36,
-                "lottery": "ssq",
-                "basis_issue": "2026144",
-                "target_draw_date": "2026-12-17",
-                "actual_issue": "2026145",
-                "predicted_main": [
-                  11,
-                  14,
-                  17,
-                  24,
-                  27,
-                  32
-                ],
-                "predicted_bonus": [
-                  7
-                ],
-                "actual_main": [
-                  4,
-                  9,
-                  10,
-                  14,
-                  22,
-                  32
-                ],
-                "actual_bonus": [
-                  10
-                ],
-                "model_version": "unified-v1.5-frozen-oos-holdout",
-                "freeze_sha256": "91f8dc779d41b00f42623983bc0dc41eded4f32e262d031b697130a1408646a6",
-                "main_hits": 2,
-                "bonus_hits": 0,
-                "tier": null,
-                "prize_amount": 0,
-                "prize_status": "VERIFIED",
-                "cost": 2,
-                "net_return": -2,
-                "model_attribution": {
-                  "main": {
-                    "bayes": {
-                      "brier": 0.1453682765487797,
-                      "logloss": 0.46243636398487925,
-                      "topk_recall": 0.3333333333333333,
-                      "mean_hits": 2.0,
-                      "calibration_gap": 0.0
-                    },
-                    "hist_gb": {
-                      "brier": 0.14454155590109985,
-                      "logloss": 0.46159148279027434,
-                      "topk_recall": 0.3333333333333333,
-                      "mean_hits": 2.0,
-                      "calibration_gap": 0.001698257170398676
-                    },
-                    "logistic": {
-                      "brier": 0.14736110433339944,
-                      "logloss": 0.4698655221794184,
-                      "topk_recall": 0.3333333333333333,
-                      "mean_hits": 2.0,
-                      "calibration_gap": 0.00011748162144448182
-                    },
-                    "uniform": {
-                      "brier": 0.14876033057851237,
-                      "logloss": 0.4741393130578374,
-                      "topk_recall": 0.16666666666666666,
-                      "mean_hits": 1.0,
-                      "calibration_gap": 0.0
-                    }
-                  },
-                  "bonus": {
-                    "bayes": {
-                      "brier": 0.05878472328186035,
-                      "logloss": 0.23438832164776768,
-                      "topk_recall": 0.0,
-                      "mean_hits": 0.0,
-                      "calibration_gap": 0.0
-                    },
-                    "hist_gb": {
-                      "brier": 0.060284854031172515,
-                      "logloss": 0.25104356832268315,
-                      "topk_recall": 0.0,
-                      "mean_hits": 0.0,
-                      "calibration_gap": 0.010088094804025692
-                    },
-                    "logistic": {
-                      "brier": 0.05750824469038069,
-                      "logloss": 0.22455315231322046,
-                      "topk_recall": 0.0,
-                      "mean_hits": 0.0,
-                      "calibration_gap": 0.0008685360624467037
-                    },
-                    "uniform": {
-                      "brier": 0.05859375,
-                      "logloss": 0.2337916587064593,
-                      "topk_recall": 0.0,
-                      "mean_hits": 0.0,
-                      "calibration_gap": 0.0
-                    }
-                  }
-                },
-                "governance_action": "保持；单期结果仅增加前向样本，不触发模型晋级。下次训练更新滚动验证和留出门槛。"
-              }
-            ]
+            "reviews": []
           },
           "dlt": {
             "error": "DLT official fetch failed: 567 Server Error: Unknown Status for url: https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85&provinceId=0&pageSize=100&isVerify=1&pageNo=1; provincial official fallback failed: duplicate/non-increasing draw dates"
@@ -229,7 +127,7 @@
     "status": "WITHHELD",
     "reason": "NO_DRAW_TODAY",
     "lottery": "ssq",
-    "evaluated_at": "2026-12-18T13:53:06.702196+08:00",
+    "evaluated_at": "2026-12-18T18:29:26.618216+08:00",
     "target_draw_date": "2026-12-18",
     "valid_until": "2026-12-18T20:00:00+08:00",
     "checks": {},
