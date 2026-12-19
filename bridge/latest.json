@@ -1,9 +1,9 @@
 {
   "schema_version": "1.3",
-  "generated_at": "2026-12-19T13:40:32.131660+08:00",
+  "generated_at": "2026-12-19T17:58:19.357548+08:00",
   "bridge_health": {
     "status": "CURRENT",
-    "cloud_age_seconds": 17.001141,
+    "cloud_age_seconds": 15.712191,
     "job_errors": [
       {
         "job": "morning-sync",
@@ -78,8 +78,8 @@
               {
                 "name": "QJHWC/football-prediction",
                 "source_url": "https://github.com/QJHWC/football-prediction",
-                "stars": 8,
-                "updated_at": "2026-12-13T11:23:35Z",
+                "stars": 9,
+                "updated_at": "2026-12-19T08:09:42Z",
                 "method_tags": [],
                 "hypothesis": "Lottery-related repository; requires manual/LLM method extraction",
                 "decision": "pending-validation"
@@ -109,6 +109,16 @@
         "status": "error",
         "details": {
           "error": "DLT official fetch failed: 567 Server Error: Unknown Status for url: https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85&provinceId=0&pageSize=100&isVerify=1&pageNo=1; provincial official fallback failed: duplicate/non-increasing draw dates"
+        }
+      },
+      {
+        "job": "delivery-readiness-dlt",
+        "status": "error",
+        "details": {
+          "target_draw_date": "2026-12-19",
+          "prediction_id": null,
+          "code": "RECOMMENDATION_MISSING",
+          "reason": "16:00推送前尚无正式冻结记录；需告警并在截止前重试，截止后禁止补预测"
         }
       }
     ]
@@ -156,7 +166,7 @@
       "status": "WITHHELD",
       "reason": "NO_DRAW_TODAY",
       "lottery": "ssq",
-      "evaluated_at": "2026-12-19T13:40:32.131660+08:00",
+      "evaluated_at": "2026-12-19T17:58:19.357548+08:00",
       "target_draw_date": "2026-12-19",
       "valid_until": "2026-12-19T20:00:00+08:00",
       "checks": {},
@@ -168,7 +178,7 @@
       "status": "WITHHELD",
       "reason": "RECOMMENDATION_MISSING",
       "lottery": "dlt",
-      "evaluated_at": "2026-12-19T13:40:32.131660+08:00",
+      "evaluated_at": "2026-12-19T17:58:19.357548+08:00",
       "target_draw_date": "2026-12-19",
       "valid_until": "2026-12-19T20:00:00+08:00",
       "checks": {},
@@ -182,7 +192,7 @@
   "dlt": null,
   "latest_review": null,
   "latest_cloud_run": {
-    "now": "2026-12-19T13:40:15.130519+08:00",
+    "now": "2026-12-19T17:58:03.645357+08:00",
     "actions": [
       {
         "job": "calendar-status",
@@ -273,8 +283,8 @@
               {
                 "name": "QJHWC/football-prediction",
                 "source_url": "https://github.com/QJHWC/football-prediction",
-                "stars": 8,
-                "updated_at": "2026-12-13T11:23:35Z",
+                "stars": 9,
+                "updated_at": "2026-12-19T08:09:42Z",
                 "method_tags": [],
                 "hypothesis": "Lottery-related repository; requires manual/LLM method extraction",
                 "decision": "pending-validation"
@@ -318,22 +328,22 @@
       },
       {
         "job": "delivery-readiness-dlt",
-        "status": "pending",
+        "status": "error",
         "details": {
           "target_draw_date": "2026-12-19",
           "prediction_id": null,
-          "code": "AWAITING_FREEZE",
-          "reason": "尚未生成正式冻结记录"
+          "code": "RECOMMENDATION_MISSING",
+          "reason": "16:00推送前尚无正式冻结记录；需告警并在截止前重试，截止后禁止补预测"
         }
       }
     ],
     "trigger": {
       "event": "schedule",
-      "schedule_utc": "37 0 * * *",
-      "run_id": "50450023779",
+      "schedule_utc": "7 4,6 * * *",
+      "run_id": "50473443775",
       "run_attempt": "1",
-      "event_sha": "4f0f42e60319dcddf210c79f53df3acb12ef6f7c",
-      "checkout_sha": "4f0f42e60319dcddf210c79f53df3acb12ef6f7c"
+      "event_sha": "27c4955782509930ec79e1705caa96bcb0d66997",
+      "checkout_sha": "27c4955782509930ec79e1705caa96bcb0d66997"
     }
   },
   "recent_reviews": [
