@@ -1,6 +1,13 @@
 {
-  "generated_at": "2026-12-21T03:14:05.956538+08:00",
+  "generated_at": "2026-12-21T14:18:27.018025+08:00",
   "candidates": [
+    {
+      "discovered_at": "2026-12-21 06:10:10",
+      "name": "snowaterlc/Multi-Agent-Lottery-Prediction-System",
+      "source_url": "https://github.com/snowaterlc/Multi-Agent-Lottery-Prediction-System",
+      "hypothesis": "Candidate methods: walk_forward",
+      "decision": "pending"
+    },
     {
       "discovered_at": "2026-11-10 07:42:06",
       "name": "veriyoung/super-lotto-tool",
