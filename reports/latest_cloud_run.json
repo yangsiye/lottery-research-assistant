@@ -1,5 +1,5 @@
 {
-  "now": "2026-12-23T19:22:04.213944+08:00",
+  "now": "2026-12-23T22:14:40.627884+08:00",
   "actions": [
     {
       "job": "calendar-status",
@@ -110,25 +110,8 @@
           "reviews": []
         },
         "dlt": {
-          "error": "DLT official fetch failed: 567 Server Error: Unknown Status for url: https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85&provinceId=0&pageSize=100&isVerify=1&pageNo=1; provincial official fallback failed: duplicate/non-increasing draw dates"
+          "error": "DLT official fetch failed: HTTPSConnectionPool(host='webapi.sporttery.cn', port=443): Read timed out. (read timeout=20); provincial official fallback failed: duplicate/non-increasing draw dates"
         }
-      }
-    },
-    {
-      "job": "recommend-ssq",
-      "status": "skipped",
-      "draw_state": "NO_DRAW_TODAY",
-      "details": {
-        "status": "NO_DRAW_TODAY",
-        "scheduled_weekday": false,
-        "reason": "非该彩种常规开奖日"
-      }
-    },
-    {
-      "job": "recommend-dlt",
-      "status": "error",
-      "details": {
-        "error": "DLT official fetch failed: 567 Server Error: Unknown Status for url: https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85&provinceId=0&pageSize=100&isVerify=1&pageNo=1; provincial official fallback failed: duplicate/non-increasing draw dates"
       }
     },
     {
@@ -144,10 +127,10 @@
   ],
   "trigger": {
     "event": "schedule",
-    "schedule_utc": "7 4,6 * * *",
-    "run_id": "51319668805",
+    "schedule_utc": "37 6 * * *",
+    "run_id": "51353153407",
     "run_attempt": "1",
-    "event_sha": "1e7c81302049580c3aedfe3ecf4ce2bdc48d8f36",
-    "checkout_sha": "1e7c81302049580c3aedfe3ecf4ce2bdc48d8f36"
+    "event_sha": "c9b78dae4ab8b19968bce849ca875a817a184c32",
+    "checkout_sha": "c9b78dae4ab8b19968bce849ca875a817a184c32"
   }
 }
