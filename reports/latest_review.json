@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-22T22:31:34.797588+08:00",
+  "as_of": "2026-12-24T22:47:03.628548+08:00",
   "calendar": {
     "ssq": {
       "status": "WAITING_DRAW",
@@ -16,36 +16,36 @@
     "draw_state": "DRAW_COMPLETED",
     "reviews": [
       {
-        "prediction_id": 38,
+        "prediction_id": 39,
         "lottery": "ssq",
-        "basis_issue": "2026146",
-        "target_draw_date": "2026-12-22",
-        "actual_issue": "2026147",
+        "basis_issue": "2026147",
+        "target_draw_date": "2026-12-24",
+        "actual_issue": "2026148",
         "predicted_main": [
-          6,
           8,
-          9,
-          12,
-          13,
-          17
+          16,
+          18,
+          23,
+          28,
+          31
         ],
         "predicted_bonus": [
-          9
+          10
         ],
         "actual_main": [
-          9,
-          10,
-          17,
+          4,
+          13,
           19,
-          29,
-          33
+          22,
+          23,
+          29
         ],
         "actual_bonus": [
-          12
+          13
         ],
         "model_version": "unified-v1.5-frozen-oos-holdout",
-        "freeze_sha256": "b7c17b916c40ce5adeab64b0b9b54b5bccc431a2162914f1a55b543c5fdf05b3",
-        "main_hits": 2,
+        "freeze_sha256": "d95f76a8110997316c086457c498ba1a762afe0eda29b0db1e4e356c0d046baa",
+        "main_hits": 1,
         "bonus_hits": 0,
         "tier": null,
         "prize_amount": 0,
@@ -55,55 +55,55 @@
         "model_attribution": {
           "main": {
             "bayes": {
-              "brier": 0.14880774631973143,
-              "logloss": 0.4744941899501255,
-              "topk_recall": 0.16666666666666666,
-              "mean_hits": 1.0,
+              "brier": 0.15011514710985926,
+              "logloss": 0.47899114842648494,
+              "topk_recall": 0.3333333333333333,
+              "mean_hits": 2.0,
               "calibration_gap": 0.0
             },
             "hist_gb": {
-              "brier": 0.14797575361032475,
-              "logloss": 0.4716096817701096,
-              "topk_recall": 0.3333333333333333,
-              "mean_hits": 2.0,
-              "calibration_gap": 0.00020223811635122768
-            },
-            "logistic": {
-              "brier": 0.14821948302838148,
-              "logloss": 0.47221092652057245,
+              "brier": 0.14972046894008306,
+              "logloss": 0.4774204754133329,
               "topk_recall": 0.16666666666666666,
               "mean_hits": 1.0,
-              "calibration_gap": 2.590902579954757e-05
+              "calibration_gap": 0.0013391371082851211
+            },
+            "logistic": {
+              "brier": 0.15108006904632354,
+              "logloss": 0.48190989130480283,
+              "topk_recall": 0.0,
+              "mean_hits": 0.0,
+              "calibration_gap": 0.0001444962941767325
             },
             "uniform": {
-              "brier": 0.1487603305785124,
-              "logloss": 0.47413931305783746,
-              "topk_recall": 0.3333333333333333,
-              "mean_hits": 2.0,
+              "brier": 0.14876033057851237,
+              "logloss": 0.4741393130578374,
+              "topk_recall": 0.16666666666666666,
+              "mean_hits": 1.0,
               "calibration_gap": 0.0
             }
           },
           "bonus": {
             "bayes": {
-              "brier": 0.059265851974487305,
-              "logloss": 0.23871044784596124,
+              "brier": 0.059747934341430664,
+              "logloss": 0.2433150962423291,
               "topk_recall": 0.0,
               "mean_hits": 0.0,
               "calibration_gap": 0.0
             },
             "hist_gb": {
-              "brier": 0.061161418227622596,
-              "logloss": 0.2541794764957172,
+              "brier": 0.0612286797658212,
+              "logloss": 0.25068884525306195,
               "topk_recall": 0.0,
               "mean_hits": 0.0,
-              "calibration_gap": 0.002617775346021013
+              "calibration_gap": 0.0006115047477079361
             },
             "logistic": {
-              "brier": 0.05804136887893608,
-              "logloss": 0.22856717129488927,
+              "brier": 0.058982484871057034,
+              "logloss": 0.2362676849594313,
               "topk_recall": 0.0,
               "mean_hits": 0.0,
-              "calibration_gap": 0.00040235808816960206
+              "calibration_gap": 0.00028401104930952936
             },
             "uniform": {
               "brier": 0.05859375,
