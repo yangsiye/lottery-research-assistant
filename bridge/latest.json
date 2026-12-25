@@ -1,9 +1,9 @@
 {
   "schema_version": "1.3",
-  "generated_at": "2026-12-25T19:27:39.213617+08:00",
+  "generated_at": "2026-12-25T22:13:33.656061+08:00",
   "bridge_health": {
     "status": "CURRENT",
-    "cloud_age_seconds": 16.415241,
+    "cloud_age_seconds": 13.335229,
     "job_errors": [
       {
         "job": "morning-sync",
@@ -147,7 +147,7 @@
       "status": "WITHHELD",
       "reason": "NO_DRAW_TODAY",
       "lottery": "ssq",
-      "evaluated_at": "2026-12-25T19:27:39.213617+08:00",
+      "evaluated_at": "2026-12-25T22:13:33.656061+08:00",
       "target_draw_date": "2026-12-25",
       "valid_until": "2026-12-25T20:00:00+08:00",
       "checks": {},
@@ -159,7 +159,7 @@
       "status": "WITHHELD",
       "reason": "NO_DRAW_TODAY",
       "lottery": "dlt",
-      "evaluated_at": "2026-12-25T19:27:39.213617+08:00",
+      "evaluated_at": "2026-12-25T22:13:33.656061+08:00",
       "target_draw_date": "2026-12-25",
       "valid_until": "2026-12-25T20:00:00+08:00",
       "checks": {},
@@ -172,7 +172,7 @@
   "dlt": null,
   "latest_review": null,
   "latest_cloud_run": {
-    "now": "2026-12-25T19:27:22.798376+08:00",
+    "now": "2026-12-25T22:13:20.320832+08:00",
     "actions": [
       {
         "job": "calendar-status",
@@ -286,35 +286,15 @@
             "error": "DLT official fetch failed: 567 Server Error: Unknown Status for url: https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85&provinceId=0&pageSize=100&isVerify=1&pageNo=1; provincial official fallback failed: duplicate/non-increasing draw dates"
           }
         }
-      },
-      {
-        "job": "recommend-ssq",
-        "status": "skipped",
-        "draw_state": "NO_DRAW_TODAY",
-        "details": {
-          "status": "NO_DRAW_TODAY",
-          "scheduled_weekday": false,
-          "reason": "非该彩种常规开奖日"
-        }
-      },
-      {
-        "job": "recommend-dlt",
-        "status": "skipped",
-        "draw_state": "NO_DRAW_TODAY",
-        "details": {
-          "status": "NO_DRAW_TODAY",
-          "scheduled_weekday": false,
-          "reason": "非该彩种常规开奖日"
-        }
       }
     ],
     "trigger": {
       "event": "schedule",
-      "schedule_utc": "7 4,6 * * *",
-      "run_id": "51777718419",
+      "schedule_utc": "37 6 * * *",
+      "run_id": "51797821285",
       "run_attempt": "1",
-      "event_sha": "7f5d3c656ca0a56949d034fcf240a22b3033a7fa",
-      "checkout_sha": "7f5d3c656ca0a56949d034fcf240a22b3033a7fa"
+      "event_sha": "164c553ebc15076bda3b2f986dfe72bf87555775",
+      "checkout_sha": "164c553ebc15076bda3b2f986dfe72bf87555775"
     }
   },
   "recent_reviews": [
