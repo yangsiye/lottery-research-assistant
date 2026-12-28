@@ -1,5 +1,5 @@
 {
-  "now": "2026-12-28T15:18:00.216070+08:00",
+  "now": "2026-12-28T20:57:21.070438+08:00",
   "actions": [
     {
       "job": "calendar-status",
@@ -115,39 +115,22 @@
       }
     },
     {
-      "job": "recommend-ssq",
-      "status": "skipped",
-      "draw_state": "NO_DRAW_TODAY",
-      "details": {
-        "status": "NO_DRAW_TODAY",
-        "scheduled_weekday": false,
-        "reason": "非该彩种常规开奖日"
-      }
-    },
-    {
-      "job": "recommend-dlt",
-      "status": "error",
-      "details": {
-        "error": "DLT official fetch failed: 567 Server Error: Unknown Status for url: https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85&provinceId=0&pageSize=100&isVerify=1&pageNo=1; provincial official fallback failed: duplicate/non-increasing draw dates"
-      }
-    },
-    {
       "job": "delivery-readiness-dlt",
-      "status": "pending",
+      "status": "error",
       "details": {
         "target_draw_date": "2026-12-28",
         "prediction_id": null,
-        "code": "AWAITING_FREEZE",
-        "reason": "尚未生成正式冻结记录"
+        "code": "RECOMMENDATION_MISSING",
+        "reason": "16:00推送前尚无正式冻结记录；需告警并在截止前重试，截止后禁止补预测"
       }
     }
   ],
   "trigger": {
     "event": "schedule",
-    "schedule_utc": "37 0 * * *",
-    "run_id": "52246496954",
+    "schedule_utc": "7 4,6 * * *",
+    "run_id": "52299576250",
     "run_attempt": "1",
-    "event_sha": "78324848787d407c014438230a998b9f390833a8",
-    "checkout_sha": "78324848787d407c014438230a998b9f390833a8"
+    "event_sha": "d68442238a3c65855024baa8adc3b284ef553202",
+    "checkout_sha": "d68442238a3c65855024baa8adc3b284ef553202"
   }
 }
