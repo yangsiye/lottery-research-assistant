@@ -1,5 +1,5 @@
 {
-  "now": "2027-01-01T23:17:53.573464+08:00",
+  "now": "2027-01-01T23:44:27.039576+08:00",
   "actions": [
     {
       "job": "calendar-status",
@@ -113,43 +113,14 @@
           "error": "DLT official fetch failed: 567 Server Error: Unknown Status for url: https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85&provinceId=0&pageSize=100&isVerify=1&pageNo=1; provincial official fallback failed: duplicate/non-increasing draw dates"
         }
       }
-    },
-    {
-      "job": "night-review",
-      "status": "ok",
-      "details": {
-        "as_of": "2027-01-01T23:17:53.573464+08:00",
-        "calendar": {
-          "ssq": {
-            "status": "RULES_UNVERIFIED",
-            "scheduled_weekday": false,
-            "reason": "尚未核验该年度官方休市公告，暂停推荐"
-          },
-          "dlt": {
-            "status": "RULES_UNVERIFIED",
-            "scheduled_weekday": false,
-            "reason": "尚未核验该年度官方休市公告，暂停推荐"
-          }
-        },
-        "ssq": {
-          "draw_state": "RULES_UNVERIFIED",
-          "reviews": [],
-          "reason": "尚未核验该年度官方休市公告，暂停推荐"
-        },
-        "dlt": {
-          "draw_state": "RULES_UNVERIFIED",
-          "reviews": [],
-          "reason": "尚未核验该年度官方休市公告，暂停推荐"
-        }
-      }
     }
   ],
   "trigger": {
     "event": "schedule",
-    "schedule_utc": "37 6 * * *",
-    "run_id": "53157522129",
+    "schedule_utc": "7,30,45 7 * * *",
+    "run_id": "53160647255",
     "run_attempt": "1",
-    "event_sha": "a03c4549658b064b631a446d58c7535e9a5c911e",
-    "checkout_sha": "a03c4549658b064b631a446d58c7535e9a5c911e"
+    "event_sha": "abde26d2cf5a9ff4b23d90cedf2b782869753cd6",
+    "checkout_sha": "abde26d2cf5a9ff4b23d90cedf2b782869753cd6"
   }
 }
