@@ -1,5 +1,5 @@
 {
-  "now": "2027-01-01T15:31:46.900344+08:00",
+  "now": "2027-01-01T20:36:26.854425+08:00",
   "actions": [
     {
       "job": "calendar-status",
@@ -113,34 +113,14 @@
           "error": "DLT official fetch failed: 567 Server Error: Unknown Status for url: https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85&provinceId=0&pageSize=100&isVerify=1&pageNo=1; provincial official fallback failed: duplicate/non-increasing draw dates"
         }
       }
-    },
-    {
-      "job": "recommend-ssq",
-      "status": "skipped",
-      "draw_state": "RULES_UNVERIFIED",
-      "details": {
-        "status": "RULES_UNVERIFIED",
-        "scheduled_weekday": false,
-        "reason": "尚未核验该年度官方休市公告，暂停推荐"
-      }
-    },
-    {
-      "job": "recommend-dlt",
-      "status": "skipped",
-      "draw_state": "RULES_UNVERIFIED",
-      "details": {
-        "status": "RULES_UNVERIFIED",
-        "scheduled_weekday": false,
-        "reason": "尚未核验该年度官方休市公告，暂停推荐"
-      }
     }
   ],
   "trigger": {
     "event": "schedule",
-    "schedule_utc": "37 0 * * *",
-    "run_id": "53107263085",
+    "schedule_utc": "7 4,6 * * *",
+    "run_id": "53139289667",
     "run_attempt": "1",
-    "event_sha": "31afc3a384f88322e7d46dd0fa900bb6d5d47b2d",
-    "checkout_sha": "31afc3a384f88322e7d46dd0fa900bb6d5d47b2d"
+    "event_sha": "f50efe5f76465c1f36c00b2de4b50dbb0326c750",
+    "checkout_sha": "f50efe5f76465c1f36c00b2de4b50dbb0326c750"
   }
 }
