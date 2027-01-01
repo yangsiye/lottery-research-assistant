@@ -1,9 +1,9 @@
 {
   "schema_version": "1.3",
-  "generated_at": "2027-01-01T20:42:03.397958+08:00",
+  "generated_at": "2027-01-01T23:18:07.494610+08:00",
   "bridge_health": {
     "status": "CURRENT",
-    "cloud_age_seconds": 336.543533,
+    "cloud_age_seconds": 13.921146,
     "job_errors": [
       {
         "job": "morning-sync",
@@ -118,7 +118,31 @@
       "as_of_date": "2027-01-01"
     }
   },
-  "latest_review": null,
+  "latest_review": {
+    "as_of": "2027-01-01T23:17:53.573464+08:00",
+    "calendar": {
+      "ssq": {
+        "status": "RULES_UNVERIFIED",
+        "scheduled_weekday": false,
+        "reason": "尚未核验该年度官方休市公告，暂停推荐"
+      },
+      "dlt": {
+        "status": "RULES_UNVERIFIED",
+        "scheduled_weekday": false,
+        "reason": "尚未核验该年度官方休市公告，暂停推荐"
+      }
+    },
+    "ssq": {
+      "draw_state": "RULES_UNVERIFIED",
+      "reviews": [],
+      "reason": "尚未核验该年度官方休市公告，暂停推荐"
+    },
+    "dlt": {
+      "draw_state": "RULES_UNVERIFIED",
+      "reviews": [],
+      "reason": "尚未核验该年度官方休市公告，暂停推荐"
+    }
+  },
   "recent_reviews": [
     {
       "prediction_id": 42,

@@ -1,26 +1,25 @@
 {
-  "as_of": "2026-12-31T23:13:28.016211+08:00",
+  "as_of": "2027-01-01T23:17:53.573464+08:00",
   "calendar": {
     "ssq": {
-      "status": "WAITING_DRAW",
-      "scheduled_weekday": true,
-      "reason": "常规开奖日，等待官方开奖结果"
+      "status": "RULES_UNVERIFIED",
+      "scheduled_weekday": false,
+      "reason": "尚未核验该年度官方休市公告，暂停推荐"
     },
     "dlt": {
-      "status": "NO_DRAW_TODAY",
+      "status": "RULES_UNVERIFIED",
       "scheduled_weekday": false,
-      "reason": "非该彩种常规开奖日"
+      "reason": "尚未核验该年度官方休市公告，暂停推荐"
     }
   },
   "ssq": {
-    "draw_state": "DRAW_COMPLETED",
+    "draw_state": "RULES_UNVERIFIED",
     "reviews": [],
-    "reason": "官方开奖结果已入库",
-    "prediction_available": true
+    "reason": "尚未核验该年度官方休市公告，暂停推荐"
   },
   "dlt": {
-    "draw_state": "NO_DRAW_TODAY",
+    "draw_state": "RULES_UNVERIFIED",
     "reviews": [],
-    "reason": "非该彩种常规开奖日"
+    "reason": "尚未核验该年度官方休市公告，暂停推荐"
   }
 }

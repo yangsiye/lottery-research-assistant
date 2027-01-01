@@ -1,9 +1,9 @@
 {
   "schema_version": "1.3",
-  "generated_at": "2027-01-01T20:42:03.397958+08:00",
+  "generated_at": "2027-01-01T23:18:07.494610+08:00",
   "bridge_health": {
     "status": "CURRENT",
-    "cloud_age_seconds": 336.543533,
+    "cloud_age_seconds": 13.921146,
     "job_errors": [
       {
         "job": "morning-sync",
@@ -147,7 +147,7 @@
       "status": "WITHHELD",
       "reason": "RULES_UNVERIFIED",
       "lottery": "ssq",
-      "evaluated_at": "2027-01-01T20:42:03.397958+08:00",
+      "evaluated_at": "2027-01-01T23:18:07.494610+08:00",
       "target_draw_date": "2027-01-01",
       "valid_until": "2027-01-01T20:00:00+08:00",
       "checks": {},
@@ -159,7 +159,7 @@
       "status": "WITHHELD",
       "reason": "RULES_UNVERIFIED",
       "lottery": "dlt",
-      "evaluated_at": "2027-01-01T20:42:03.397958+08:00",
+      "evaluated_at": "2027-01-01T23:18:07.494610+08:00",
       "target_draw_date": "2027-01-01",
       "valid_until": "2027-01-01T20:00:00+08:00",
       "checks": {},
@@ -170,9 +170,33 @@
   },
   "ssq": null,
   "dlt": null,
-  "latest_review": null,
+  "latest_review": {
+    "as_of": "2027-01-01T23:17:53.573464+08:00",
+    "calendar": {
+      "ssq": {
+        "status": "RULES_UNVERIFIED",
+        "scheduled_weekday": false,
+        "reason": "尚未核验该年度官方休市公告，暂停推荐"
+      },
+      "dlt": {
+        "status": "RULES_UNVERIFIED",
+        "scheduled_weekday": false,
+        "reason": "尚未核验该年度官方休市公告，暂停推荐"
+      }
+    },
+    "ssq": {
+      "draw_state": "RULES_UNVERIFIED",
+      "reviews": [],
+      "reason": "尚未核验该年度官方休市公告，暂停推荐"
+    },
+    "dlt": {
+      "draw_state": "RULES_UNVERIFIED",
+      "reviews": [],
+      "reason": "尚未核验该年度官方休市公告，暂停推荐"
+    }
+  },
   "latest_cloud_run": {
-    "now": "2027-01-01T20:36:26.854425+08:00",
+    "now": "2027-01-01T23:17:53.573464+08:00",
     "actions": [
       {
         "job": "calendar-status",
@@ -286,15 +310,44 @@
             "error": "DLT official fetch failed: 567 Server Error: Unknown Status for url: https://webapi.sporttery.cn/gateway/lottery/getHistoryPageListV1.qry?gameNo=85&provinceId=0&pageSize=100&isVerify=1&pageNo=1; provincial official fallback failed: duplicate/non-increasing draw dates"
           }
         }
+      },
+      {
+        "job": "night-review",
+        "status": "ok",
+        "details": {
+          "as_of": "2027-01-01T23:17:53.573464+08:00",
+          "calendar": {
+            "ssq": {
+              "status": "RULES_UNVERIFIED",
+              "scheduled_weekday": false,
+              "reason": "尚未核验该年度官方休市公告，暂停推荐"
+            },
+            "dlt": {
+              "status": "RULES_UNVERIFIED",
+              "scheduled_weekday": false,
+              "reason": "尚未核验该年度官方休市公告，暂停推荐"
+            }
+          },
+          "ssq": {
+            "draw_state": "RULES_UNVERIFIED",
+            "reviews": [],
+            "reason": "尚未核验该年度官方休市公告，暂停推荐"
+          },
+          "dlt": {
+            "draw_state": "RULES_UNVERIFIED",
+            "reviews": [],
+            "reason": "尚未核验该年度官方休市公告，暂停推荐"
+          }
+        }
       }
     ],
     "trigger": {
       "event": "schedule",
-      "schedule_utc": "7 4,6 * * *",
-      "run_id": "53139289667",
+      "schedule_utc": "37 6 * * *",
+      "run_id": "53157522129",
       "run_attempt": "1",
-      "event_sha": "f50efe5f76465c1f36c00b2de4b50dbb0326c750",
-      "checkout_sha": "f50efe5f76465c1f36c00b2de4b50dbb0326c750"
+      "event_sha": "a03c4549658b064b631a446d58c7535e9a5c911e",
+      "checkout_sha": "a03c4549658b064b631a446d58c7535e9a5c911e"
     }
   },
   "recent_reviews": [
