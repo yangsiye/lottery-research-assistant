@@ -1,9 +1,9 @@
 {
   "schema_version": "1.3",
-  "generated_at": "2027-01-02T15:04:40.583666+08:00",
+  "generated_at": "2027-01-02T19:18:31.293557+08:00",
   "bridge_health": {
     "status": "CURRENT",
-    "cloud_age_seconds": 334.732817,
+    "cloud_age_seconds": 12.959812,
     "job_errors": [
       {
         "job": "morning-sync",
@@ -125,7 +125,7 @@
     "status": "WITHHELD",
     "reason": "RULES_UNVERIFIED",
     "lottery": "dlt",
-    "evaluated_at": "2027-01-02T15:04:40.583666+08:00",
+    "evaluated_at": "2027-01-02T19:18:31.293557+08:00",
     "target_draw_date": "2027-01-02",
     "valid_until": "2027-01-02T20:00:00+08:00",
     "checks": {},
